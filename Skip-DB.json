@@ -2,7 +2,7 @@
   "meta": {
     "format": 1,
     "source": "SkipDB",
-    "generated_at": "2026-12-04T06:01:23.378Z",
+    "generated_at": "2026-12-05T14:27:23.027Z",
     "timestamp_unit": "milliseconds",
     "movie_count": 1921,
     "tv_count": 1942
@@ -559601,6 +559601,30 @@
             "intro": {
               "start": 141900,
               "end": 232000,
+              "score": 0
+            },
+            "outro": {
+              "start": 1326500,
+              "end": 1416500,
+              "score": 0
+            }
+          },
+          "159": {
+            "intro": {
+              "start": 124700,
+              "end": 214800,
+              "score": 0
+            },
+            "outro": {
+              "start": 1326600,
+              "end": 1416600,
+              "score": 0
+            }
+          },
+          "160": {
+            "intro": {
+              "start": 91400,
+              "end": 181500,
               "score": 0
             },
             "outro": {
