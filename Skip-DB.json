@@ -2,10 +2,10 @@
   "meta": {
     "format": 1,
     "source": "SkipDB",
-    "generated_at": "2026-12-05T14:27:23.027Z",
+    "generated_at": "2026-12-06T14:29:20.902Z",
     "timestamp_unit": "milliseconds",
-    "movie_count": 1921,
-    "tv_count": 1942
+    "movie_count": 1922,
+    "tv_count": 1946
   },
   "movies": {
     "5": {
@@ -10524,6 +10524,16 @@
           "start": 5723600,
           "end": 6016800,
           "duration": 6016800,
+          "score": 0
+        }
+      }
+    },
+    "64777": {
+      "imdb_id": "tt0051694",
+      "segments": {
+        "outro": {
+          "start": 4525800,
+          "end": 4535000,
           "score": 0
         }
       }
@@ -431342,6 +431352,296 @@
         }
       }
     },
+    "36005": {
+      "imdb_id": "tt1214373",
+      "seasons": {
+        "1": {
+          "1": {
+            "intro": {
+              "start": 48500,
+              "end": 138500,
+              "score": 0
+            },
+            "outro": {
+              "start": 1295500,
+              "end": 1385400,
+              "score": 0
+            }
+          },
+          "2": {
+            "intro": {
+              "start": 85500,
+              "end": 175500,
+              "score": 0
+            },
+            "outro": {
+              "start": 1295600,
+              "end": 1385500,
+              "score": 0
+            }
+          },
+          "3": {
+            "intro": {
+              "start": 173000,
+              "end": 263000,
+              "score": 0
+            },
+            "outro": {
+              "start": 1296000,
+              "end": 1385900,
+              "score": 0
+            }
+          },
+          "4": {
+            "intro": {
+              "start": 59000,
+              "end": 149000,
+              "score": 0
+            },
+            "outro": {
+              "start": 1296000,
+              "end": 1386000,
+              "score": 0
+            }
+          },
+          "5": {
+            "intro": {
+              "start": 37500,
+              "end": 127500,
+              "score": 0
+            },
+            "outro": {
+              "start": 1295500,
+              "end": 1385400,
+              "score": 0
+            }
+          },
+          "6": {
+            "intro": {
+              "start": 68000,
+              "end": 158000,
+              "score": 0
+            },
+            "outro": {
+              "start": 1296000,
+              "end": 1385900,
+              "score": 0
+            }
+          },
+          "7": {
+            "intro": {
+              "start": 110000,
+              "end": 200000,
+              "score": 0
+            },
+            "outro": {
+              "start": 1296000,
+              "end": 1385900,
+              "score": 0
+            }
+          },
+          "8": {
+            "intro": {
+              "start": 113600,
+              "end": 203500,
+              "score": 0
+            },
+            "outro": {
+              "start": 1295500,
+              "end": 1385400,
+              "score": 0
+            }
+          },
+          "9": {
+            "intro": {
+              "start": 44000,
+              "end": 134000,
+              "score": 0
+            },
+            "outro": {
+              "start": 1296000,
+              "end": 1386000,
+              "score": 0
+            }
+          },
+          "10": {
+            "intro": {
+              "start": 32000,
+              "end": 122000,
+              "score": 0
+            },
+            "outro": {
+              "start": 1296000,
+              "end": 1386000,
+              "score": 0
+            }
+          },
+          "11": {
+            "intro": {
+              "start": 84500,
+              "end": 174500,
+              "score": 0
+            },
+            "outro": {
+              "start": 1295600,
+              "end": 1385500,
+              "score": 0
+            }
+          },
+          "12": {
+            "intro": {
+              "start": 125000,
+              "end": 215000,
+              "score": 0
+            },
+            "outro": {
+              "start": 1296000,
+              "end": 1386000,
+              "score": 0
+            }
+          },
+          "13": {
+            "intro": {
+              "start": 138000,
+              "end": 228000,
+              "score": 0
+            },
+            "outro": {
+              "start": 1295800,
+              "end": 1386000,
+              "score": 0
+            }
+          },
+          "14": {
+            "outro": {
+              "start": 1296800,
+              "end": 1385500,
+              "score": 0
+            }
+          },
+          "15": {
+            "intro": {
+              "start": 114000,
+              "end": 204000,
+              "score": 0
+            },
+            "outro": {
+              "start": 1295600,
+              "end": 1386000,
+              "score": 0
+            }
+          },
+          "16": {
+            "intro": {
+              "start": 122000,
+              "end": 212000,
+              "score": 0
+            },
+            "outro": {
+              "start": 1295700,
+              "end": 1386000,
+              "score": 0
+            }
+          },
+          "17": {
+            "intro": {
+              "start": 257500,
+              "end": 347500,
+              "score": 0
+            },
+            "outro": {
+              "start": 1295400,
+              "end": 1385600,
+              "score": 0
+            }
+          },
+          "18": {
+            "intro": {
+              "start": 63800,
+              "end": 153900,
+              "score": 0
+            },
+            "outro": {
+              "start": 1295500,
+              "end": 1385800,
+              "score": 0
+            }
+          },
+          "19": {
+            "intro": {
+              "start": 44000,
+              "end": 134000,
+              "score": 0
+            },
+            "outro": {
+              "start": 1295700,
+              "end": 1386000,
+              "score": 0
+            }
+          },
+          "20": {
+            "intro": {
+              "start": 163500,
+              "end": 253500,
+              "score": 0
+            },
+            "outro": {
+              "start": 1295300,
+              "end": 1385500,
+              "score": 0
+            }
+          },
+          "21": {
+            "intro": {
+              "start": 119000,
+              "end": 209000,
+              "score": 0
+            },
+            "outro": {
+              "start": 1295600,
+              "end": 1386000,
+              "score": 0
+            }
+          },
+          "22": {
+            "intro": {
+              "start": 88000,
+              "end": 178000,
+              "score": 0
+            },
+            "outro": {
+              "start": 1294700,
+              "end": 1385000,
+              "score": 0
+            }
+          },
+          "23": {
+            "intro": {
+              "start": 117500,
+              "end": 207500,
+              "score": 0
+            },
+            "outro": {
+              "start": 1295100,
+              "end": 1385500,
+              "score": 0
+            }
+          },
+          "25": {
+            "intro": {
+              "start": 136000,
+              "end": 226000,
+              "score": 0
+            },
+            "outro": {
+              "start": 1290600,
+              "end": 1381000,
+              "score": 0
+            }
+          }
+        }
+      }
+    },
     "36024": {
       "imdb_id": "tt1097194",
       "seasons": {
@@ -817488,6 +817788,109 @@
         }
       }
     },
+    "204084": {
+      "imdb_id": "tt49410334",
+      "seasons": {
+        "1": {
+          "1": {
+            "intro": {
+              "start": 0,
+              "end": 90000,
+              "score": 0
+            },
+            "outro": {
+              "start": 1290000,
+              "end": 1380000,
+              "score": 0
+            }
+          },
+          "2": {
+            "intro": {
+              "start": 0,
+              "end": 90000,
+              "score": 0
+            },
+            "outro": {
+              "start": 1290000,
+              "end": 1380000,
+              "score": 0
+            }
+          },
+          "3": {
+            "intro": {
+              "start": 0,
+              "end": 90000,
+              "score": 0
+            },
+            "outro": {
+              "start": 1290000,
+              "end": 1380000,
+              "score": 0
+            }
+          },
+          "4": {
+            "intro": {
+              "start": 0,
+              "end": 90000,
+              "score": 0
+            },
+            "outro": {
+              "start": 1290000,
+              "end": 1380000,
+              "score": 0
+            }
+          },
+          "5": {
+            "intro": {
+              "start": 0,
+              "end": 90000,
+              "score": 0
+            },
+            "outro": {
+              "start": 1290000,
+              "end": 1380000,
+              "score": 0
+            }
+          },
+          "6": {
+            "intro": {
+              "start": 0,
+              "end": 90000,
+              "score": 0
+            },
+            "outro": {
+              "start": 1290000,
+              "end": 1380000,
+              "score": 0
+            }
+          },
+          "7": {
+            "intro": {
+              "start": 0,
+              "end": 90000,
+              "score": 0
+            },
+            "outro": {
+              "start": 1290000,
+              "end": 1380000,
+              "score": 0
+            }
+          },
+          "8": {
+            "intro": {
+              "start": 0,
+              "end": 90000,
+              "score": 0
+            },
+            "outro": {
+              "start": 1290000,
+              "end": 1380000,
+              "score": 0
+            }
+          }
+        }
+      }
+    },
     "204112": {
       "imdb_id": "tt26895902",
       "seasons": {
@@ -851267,6 +851670,266 @@
         }
       }
     },
+    "280042": {
+      "imdb_id": "tt33258199",
+      "seasons": {
+        "1": {
+          "1": {
+            "outro": {
+              "start": 1330000,
+              "end": 1420000,
+              "score": 0
+            }
+          },
+          "2": {
+            "intro": {
+              "start": 85000,
+              "end": 175100,
+              "score": 0
+            },
+            "outro": {
+              "start": 1330100,
+              "end": 1420100,
+              "score": 0
+            }
+          },
+          "3": {
+            "intro": {
+              "start": 128000,
+              "end": 218000,
+              "score": 0
+            },
+            "outro": {
+              "start": 1303000,
+              "end": 1393000,
+              "score": 0
+            }
+          },
+          "4": {
+            "intro": {
+              "start": 0,
+              "end": 90000,
+              "score": 0
+            },
+            "outro": {
+              "start": 1289000,
+              "end": 1379000,
+              "score": 0
+            }
+          },
+          "5": {
+            "intro": {
+              "start": 82000,
+              "end": 172000,
+              "score": 0
+            },
+            "outro": {
+              "start": 1330000,
+              "end": 1420100,
+              "score": 0
+            }
+          },
+          "6": {
+            "intro": {
+              "start": 88000,
+              "end": 178100,
+              "score": 0
+            },
+            "outro": {
+              "start": 1330000,
+              "end": 1420100,
+              "score": 0
+            }
+          },
+          "7": {
+            "intro": {
+              "start": 95000,
+              "end": 185000,
+              "score": 0
+            },
+            "outro": {
+              "start": 1330000,
+              "end": 1420000,
+              "score": 0
+            }
+          },
+          "8": {
+            "intro": {
+              "start": 109000,
+              "end": 199000,
+              "score": 0
+            },
+            "outro": {
+              "start": 1330000,
+              "end": 1420000,
+              "score": 0
+            }
+          },
+          "9": {
+            "intro": {
+              "start": 108000,
+              "end": 198000,
+              "score": 0
+            },
+            "outro": {
+              "start": 1330000,
+              "end": 1420000,
+              "score": 0
+            }
+          },
+          "10": {
+            "outro": {
+              "start": 1330000,
+              "end": 1420000,
+              "score": 0
+            }
+          },
+          "11": {
+            "intro": {
+              "start": 0,
+              "end": 90000,
+              "score": 0
+            },
+            "outro": {
+              "start": 1329900,
+              "end": 1420000,
+              "score": 0
+            }
+          },
+          "12": {
+            "outro": {
+              "start": 1330000,
+              "end": 1420100,
+              "score": 0
+            }
+          }
+        },
+        "2": {
+          "1": {
+            "outro": {
+              "start": 1330000,
+              "end": 1420000,
+              "score": 0
+            }
+          },
+          "2": {
+            "intro": {
+              "start": 72000,
+              "end": 162000,
+              "score": 0
+            },
+            "outro": {
+              "start": 1330000,
+              "end": 1420000,
+              "score": 0
+            }
+          },
+          "3": {
+            "intro": {
+              "start": 0,
+              "end": 90000,
+              "score": 0
+            },
+            "outro": {
+              "start": 1330000,
+              "end": 1420000,
+              "score": 0
+            }
+          },
+          "4": {
+            "intro": {
+              "start": 0,
+              "end": 90000,
+              "score": 0
+            },
+            "outro": {
+              "start": 1330000,
+              "end": 1420000,
+              "score": 0
+            }
+          },
+          "5": {
+            "intro": {
+              "start": 87000,
+              "end": 177100,
+              "score": 0
+            },
+            "outro": {
+              "start": 1330100,
+              "end": 1420100,
+              "score": 0
+            }
+          },
+          "6": {
+            "intro": {
+              "start": 26000,
+              "end": 116000,
+              "score": 0
+            },
+            "outro": {
+              "start": 1330000,
+              "end": 1420000,
+              "score": 0
+            }
+          },
+          "7": {
+            "intro": {
+              "start": 164000,
+              "end": 254000,
+              "score": 0
+            },
+            "outro": {
+              "start": 1330000,
+              "end": 1420000,
+              "score": 0
+            }
+          },
+          "8": {
+            "intro": {
+              "start": 60100,
+              "end": 150000,
+              "score": 0
+            },
+            "outro": {
+              "start": 1330000,
+              "end": 1420000,
+              "score": 0
+            }
+          },
+          "9": {
+            "intro": {
+              "start": 0,
+              "end": 90000,
+              "score": 0
+            },
+            "outro": {
+              "start": 1330000,
+              "end": 1420000,
+              "score": 0
+            }
+          },
+          "10": {
+            "intro": {
+              "start": 0,
+              "end": 90000,
+              "score": 0
+            },
+            "outro": {
+              "start": 1329900,
+              "end": 1419900,
+              "score": 0
+            }
+          },
+          "11": {
+            "intro": {
+              "start": 129000,
+              "end": 219000,
+              "score": 0
+            }
+          }
+        }
+      }
+    },
     "280366": {
       "imdb_id": "tt36082234",
       "seasons": {
@@ -851541,6 +852204,113 @@
         }
       }
     },
+    "283880": {
+      "imdb_id": "tt37431541",
+      "seasons": {
+        "1": {
+          "2": {
+            "intro": {
+              "start": 16000,
+              "end": 76000,
+              "score": 0
+            },
+            "outro": {
+              "start": 676000,
+              "end": 721000,
+              "score": 0
+            }
+          },
+          "3": {
+            "intro": {
+              "start": 60000,
+              "end": 120100,
+              "score": 0
+            },
+            "outro": {
+              "start": 661100,
+              "end": 721100,
+              "score": 0
+            }
+          },
+          "4": {
+            "outro": {
+              "start": 661100,
+              "end": 721100,
+              "score": 0
+            }
+          },
+          "5": {
+            "intro": {
+              "start": 43000,
+              "end": 103100,
+              "score": 0
+            },
+            "outro": {
+              "start": 661100,
+              "end": 721100,
+              "score": 0
+            }
+          },
+          "6": {
+            "outro": {
+              "start": 661000,
+              "end": 721100,
+              "score": 0
+            }
+          },
+          "7": {
+            "intro": {
+              "start": 32000,
+              "end": 91000,
+              "score": 0
+            },
+            "outro": {
+              "start": 661000,
+              "end": 721100,
+              "score": 0
+            }
+          },
+          "8": {
+            "outro": {
+              "start": 661100,
+              "end": 721100,
+              "score": 0
+            }
+          },
+          "9": {
+            "intro": {
+              "start": 39000,
+              "end": 99100,
+              "score": 0
+            }
+          },
+          "10": {
+            "intro": {
+              "start": 88000,
+              "end": 147000,
+              "score": 0
+            },
+            "outro": {
+              "start": 660000,
+              "end": 720000,
+              "score": 0
+            }
+          },
+          "11": {
+            "intro": {
+              "start": 106100,
+              "end": 165100,
+              "score": 0
+            },
+            "outro": {
+              "start": 660100,
+              "end": 720100,
+              "score": 0
+            }
+          }
+        }
+      }
+    },
     "283938": {
       "imdb_id": "tt43650242",
       "seasons": {
@@ -851548,12 +852318,86 @@
           "1": {
             "intro": {
               "start": 25000,
-              "end": 114000,
+              "end": 115000,
               "score": 0
             },
             "outro": {
               "start": 1325000,
-              "end": 1414000,
+              "end": 1415000,
+              "score": 0
+            }
+          },
+          "2": {
+            "intro": {
+              "start": 27000,
+              "end": 117000,
+              "score": 0
+            },
+            "outro": {
+              "start": 1325000,
+              "end": 1415000,
+              "score": 0
+            }
+          },
+          "3": {
+            "intro": {
+              "start": 31000,
+              "end": 121000,
+              "score": 0
+            },
+            "outro": {
+              "start": 1325000,
+              "end": 1415000,
+              "score": 0
+            }
+          },
+          "4": {
+            "outro": {
+              "start": 1121100,
+              "end": 1211100,
+              "score": 0
+            }
+          },
+          "6": {
+            "intro": {
+              "start": 0,
+              "end": 90000,
+              "score": 0
+            },
+            "outro": {
+              "start": 1195900,
+              "end": 1285900,
+              "score": 0
+            }
+          },
+          "7": {
+            "intro": {
+              "start": 0,
+              "end": 90000,
+              "score": 0
+            },
+            "outro": {
+              "start": 1325000,
+              "end": 1415000,
+              "score": 0
+            }
+          },
+          "8": {
+            "intro": {
+              "start": 0,
+              "end": 90000,
+              "score": 0
+            }
+          },
+          "9": {
+            "intro": {
+              "start": 39000,
+              "end": 129000,
+              "score": 0
+            },
+            "outro": {
+              "start": 1325000,
+              "end": 1415000,
               "score": 0
             }
           }
