@@ -2,7 +2,7 @@
   "meta": {
     "format": 1,
     "source": "SkipDB",
-    "generated_at": "2026-12-14T22:50:58.000Z",
+    "generated_at": "2026-12-16T01:19:00.236Z",
     "timestamp_unit": "milliseconds",
     "movie_count": 1935,
     "tv_count": 1968
@@ -385019,6 +385019,30 @@
               "end": 1409000,
               "score": 0
             }
+          },
+          "36": {
+            "intro": {
+              "start": 90000,
+              "end": 205000,
+              "score": 0
+            },
+            "outro": {
+              "start": 1324300,
+              "end": 1404200,
+              "score": 0
+            }
+          },
+          "37": {
+            "intro": {
+              "start": 191000,
+              "end": 306000,
+              "score": 0
+            },
+            "outro": {
+              "start": 1345000,
+              "end": 1425000,
+              "score": 0
+            }
           }
         }
       }
@@ -563474,6 +563498,18 @@
             "outro": {
               "start": 1326500,
               "end": 1416500,
+              "score": 0
+            }
+          },
+          "161": {
+            "intro": {
+              "start": 86300,
+              "end": 176400,
+              "score": 0
+            },
+            "outro": {
+              "start": 1326600,
+              "end": 1416600,
               "score": 0
             }
           }
@@ -861619,6 +861655,26 @@
               "start": 2572000,
               "end": 2632000,
               "duration": 2632000,
+              "score": 0
+            }
+          },
+          "2": {
+            "outro": {
+              "start": 3072000,
+              "end": 3132000,
+              "duration": 3132000,
+              "score": 0
+            },
+            "intro": {
+              "start": 216000,
+              "end": 291000,
+              "duration": 3132000,
+              "score": 0
+            },
+            "recap": {
+              "start": 0,
+              "end": 115000,
+              "duration": 3132000,
               "score": 0
             }
           }
