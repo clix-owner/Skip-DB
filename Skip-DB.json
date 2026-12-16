@@ -2,9 +2,9 @@
   "meta": {
     "format": 1,
     "source": "SkipDB",
-    "generated_at": "2026-12-13T20:00:13.204Z",
+    "generated_at": "2026-12-14T22:50:58.000Z",
     "timestamp_unit": "milliseconds",
-    "movie_count": 1930,
+    "movie_count": 1935,
     "tv_count": 1968
   },
   "movies": {
@@ -9926,6 +9926,16 @@
         }
       }
     },
+    "42025": {
+      "imdb_id": "tt0091794",
+      "segments": {
+        "outro": {
+          "start": 4774500,
+          "end": 4989500,
+          "score": 0
+        }
+      }
+    },
     "42044": {
       "imdb_id": "tt0090015",
       "segments": {
@@ -11586,6 +11596,36 @@
           "start": 6265000,
           "end": 6537700,
           "duration": 6537700,
+          "score": 0
+        }
+      }
+    },
+    "134828": {
+      "imdb_id": "tt0093792",
+      "segments": {
+        "outro": {
+          "start": 2662000,
+          "end": 3025400,
+          "score": 0
+        }
+      }
+    },
+    "134830": {
+      "imdb_id": "tt0095914",
+      "segments": {
+        "outro": {
+          "start": 2432700,
+          "end": 2688000,
+          "score": 0
+        }
+      }
+    },
+    "134831": {
+      "imdb_id": "tt0159677",
+      "segments": {
+        "outro": {
+          "start": 3006900,
+          "end": 3192500,
           "score": 0
         }
       }
@@ -21501,6 +21541,16 @@
           "start": 8085400,
           "end": 8534400,
           "duration": 8534400,
+          "score": 0
+        }
+      }
+    },
+    "1530941": {
+      "imdb_id": "tt37931873",
+      "segments": {
+        "outro": {
+          "start": 7108500,
+          "end": 7391000,
           "score": 0
         }
       }
@@ -200134,9 +200184,9 @@
           },
           "13": {
             "intro": {
-              "start": 0,
-              "end": 33600,
-              "duration": 1342900,
+              "start": 8600,
+              "end": 35000,
+              "duration": 1323000,
               "score": 0
             },
             "outro": {
