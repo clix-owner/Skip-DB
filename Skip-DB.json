@@ -2,10 +2,10 @@
   "meta": {
     "format": 1,
     "source": "SkipDB",
-    "generated_at": "2026-12-16T01:19:00.236Z",
+    "generated_at": "2026-12-16T16:03:06.270Z",
     "timestamp_unit": "milliseconds",
     "movie_count": 1935,
-    "tv_count": 1968
+    "tv_count": 1969
   },
   "movies": {
     "5": {
@@ -335569,6 +335569,55 @@
               "start": 0,
               "end": 52400,
               "duration": 2527600,
+              "score": 0
+            }
+          }
+        }
+      }
+    },
+    "18960": {
+      "imdb_id": "tt0331581",
+      "seasons": {
+        "1": {
+          "1": {
+            "outro": {
+              "start": 1477200,
+              "end": 1597900,
+              "score": 0
+            }
+          },
+          "2": {
+            "outro": {
+              "start": 1387900,
+              "end": 1508500,
+              "score": 0
+            }
+          },
+          "3": {
+            "outro": {
+              "start": 1561300,
+              "end": 1683100,
+              "score": 0
+            }
+          },
+          "4": {
+            "outro": {
+              "start": 1513200,
+              "end": 1634800,
+              "score": 0
+            }
+          },
+          "5": {
+            "outro": {
+              "start": 1538100,
+              "end": 1659700,
+              "score": 0
+            }
+          },
+          "6": {
+            "outro": {
+              "start": 1624600,
+              "end": 1726300,
               "score": 0
             }
           }
