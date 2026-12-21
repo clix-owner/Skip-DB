@@ -2,10 +2,10 @@
   "meta": {
     "format": 1,
     "source": "SkipDB",
-    "generated_at": "2026-12-19T10:50:35.487Z",
+    "generated_at": "2026-12-20T10:54:22.157Z",
     "timestamp_unit": "milliseconds",
     "movie_count": 1959,
-    "tv_count": 1984
+    "tv_count": 1985
   },
   "movies": {
     "5": {
@@ -687133,6 +687133,147 @@
             "outro": {
               "start": 1342600,
               "end": 1438000,
+              "score": 0
+            }
+          }
+        }
+      }
+    },
+    "72919": {
+      "imdb_id": "tt1987179",
+      "seasons": {
+        "1": {
+          "1": {
+            "intro": {
+              "start": 126000,
+              "end": 213000,
+              "score": 0
+            },
+            "outro": {
+              "start": 1275000,
+              "end": 1368000,
+              "score": 0
+            }
+          },
+          "2": {
+            "intro": {
+              "start": 24000,
+              "end": 111000,
+              "score": 0
+            },
+            "outro": {
+              "start": 1272900,
+              "end": 1366000,
+              "score": 0
+            }
+          },
+          "3": {
+            "intro": {
+              "start": 23000,
+              "end": 110000,
+              "score": 0
+            },
+            "outro": {
+              "start": 1271000,
+              "end": 1364000,
+              "score": 0
+            }
+          },
+          "4": {
+            "intro": {
+              "start": 24000,
+              "end": 111000,
+              "score": 0
+            },
+            "outro": {
+              "start": 1262000,
+              "end": 1355000,
+              "score": 0
+            }
+          },
+          "5": {
+            "intro": {
+              "start": 24000,
+              "end": 111000,
+              "score": 0
+            },
+            "outro": {
+              "start": 1288000,
+              "end": 1381000,
+              "score": 0
+            }
+          },
+          "6": {
+            "intro": {
+              "start": 23000,
+              "end": 110000,
+              "score": 0
+            },
+            "outro": {
+              "start": 1289000,
+              "end": 1382000,
+              "score": 0
+            }
+          },
+          "7": {
+            "intro": {
+              "start": 24000,
+              "end": 111000,
+              "score": 0
+            },
+            "outro": {
+              "start": 1286000,
+              "end": 1379000,
+              "score": 0
+            }
+          },
+          "8": {
+            "intro": {
+              "start": 23000,
+              "end": 110000,
+              "score": 0
+            }
+          },
+          "9": {
+            "intro": {
+              "start": 24000,
+              "end": 111000,
+              "score": 0
+            },
+            "outro": {
+              "start": 1293000,
+              "end": 1386000,
+              "score": 0
+            }
+          },
+          "10": {
+            "intro": {
+              "start": 23000,
+              "end": 110000,
+              "score": 0
+            },
+            "outro": {
+              "start": 1258000,
+              "end": 1351000,
+              "score": 0
+            }
+          },
+          "11": {
+            "intro": {
+              "start": 24000,
+              "end": 111000,
+              "score": 0
+            },
+            "outro": {
+              "start": 1321000,
+              "end": 1406000,
+              "score": 0
+            }
+          },
+          "12": {
+            "outro": {
+              "start": 1339000,
+              "end": 1420300,
               "score": 0
             }
           }
