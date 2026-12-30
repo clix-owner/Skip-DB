@@ -2,10 +2,10 @@
   "meta": {
     "format": 1,
     "source": "SkipDB",
-    "generated_at": "2026-12-28T14:29:17.624Z",
+    "generated_at": "2026-12-29T13:39:23.763Z",
     "timestamp_unit": "milliseconds",
     "movie_count": 1974,
-    "tv_count": 2056
+    "tv_count": 2057
   },
   "movies": {
     "5": {
@@ -20896,9 +20896,15 @@
       "imdb_id": "tt32558705",
       "segments": {
         "outro": {
-          "start": 8943000,
-          "end": 8968800,
-          "duration": 8968800,
+          "start": 8900200,
+          "end": 9495700,
+          "duration": 9495700,
+          "score": 0
+        },
+        "intro": {
+          "start": 0,
+          "end": 35200,
+          "duration": 9495700,
           "score": 0
         }
       }
@@ -737935,6 +737941,11 @@
               "end": 3233200,
               "duration": 3233200,
               "score": 0
+            },
+            "intro": {
+              "start": 406000,
+              "end": 418000,
+              "score": 0
             }
           },
           "2": {
@@ -838401,6 +838412,20 @@
         }
       }
     },
+    "218342": {
+      "imdb_id": "tt28118211",
+      "seasons": {
+        "1": {
+          "1": {
+            "intro": {
+              "start": 56000,
+              "end": 93000,
+              "score": 0
+            }
+          }
+        }
+      }
+    },
     "218563": {
       "imdb_id": "tt27462737",
       "seasons": {
@@ -854143,6 +854168,16 @@
               "end": 320000,
               "duration": 2710000,
               "score": 0
+            },
+            "recap": {
+              "start": 5000,
+              "end": 66000,
+              "score": 0
+            },
+            "outro": {
+              "start": 2702400,
+              "end": 2782500,
+              "score": 0
             }
           },
           "4": {
@@ -854150,6 +854185,16 @@
               "start": 395000,
               "end": 459000,
               "duration": 2645300,
+              "score": 0
+            },
+            "outro": {
+              "start": 2595000,
+              "end": 2645000,
+              "score": 0
+            },
+            "recap": {
+              "start": 0,
+              "end": 66000,
               "score": 0
             }
           },
@@ -870864,6 +870909,20 @@
               "duration": 3132000,
               "score": 0
             }
+          },
+          "5": {
+            "recap": {
+              "start": 0,
+              "end": 107000,
+              "duration": 2910000,
+              "score": 0
+            },
+            "intro": {
+              "start": 215000,
+              "end": 290000,
+              "duration": 2910000,
+              "score": 0
+            }
           }
         }
       }
@@ -875200,6 +875259,32 @@
               "score": 0
             }
           },
+          "4": {
+            "recap": {
+              "start": 0,
+              "end": 37000,
+              "duration": 1866000,
+              "score": 0
+            },
+            "intro": {
+              "start": 186000,
+              "end": 191000,
+              "duration": 1866000,
+              "score": 0
+            },
+            "outro": {
+              "start": 1829000,
+              "end": 1866000,
+              "duration": 1866000,
+              "score": 0
+            },
+            "preview": {
+              "start": 0,
+              "end": 0,
+              "duration": 1866000,
+              "score": 0
+            }
+          },
           "6": {
             "outro": {
               "start": 1793900,
@@ -875478,6 +875563,32 @@
               "duration": 2511000,
               "score": 0
             }
+          },
+          "3": {
+            "recap": {
+              "start": 0,
+              "end": 0,
+              "duration": 2583000,
+              "score": 0
+            },
+            "outro": {
+              "start": 2509000,
+              "end": 2583000,
+              "duration": 2583000,
+              "score": 0
+            },
+            "preview": {
+              "start": 0,
+              "end": 0,
+              "duration": 2583000,
+              "score": 0
+            },
+            "intro": {
+              "start": 46000,
+              "end": 88000,
+              "duration": 2583000,
+              "score": 0
+            }
           }
         }
       }
@@ -875561,6 +875672,32 @@
               "start": 0,
               "end": 0,
               "duration": 3231000,
+              "score": 0
+            }
+          },
+          "4": {
+            "recap": {
+              "start": 0,
+              "end": 0,
+              "duration": 3065000,
+              "score": 0
+            },
+            "outro": {
+              "start": 2989000,
+              "end": 3065000,
+              "duration": 3065000,
+              "score": 0
+            },
+            "intro": {
+              "start": 106000,
+              "end": 138000,
+              "duration": 3065000,
+              "score": 0
+            },
+            "preview": {
+              "start": 0,
+              "end": 0,
+              "duration": 3065000,
               "score": 0
             }
           }
