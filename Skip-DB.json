@@ -2,10 +2,10 @@
   "meta": {
     "format": 1,
     "source": "SkipDB",
-    "generated_at": "2026-12-29T13:39:23.763Z",
+    "generated_at": "2026-12-30T12:55:34.692Z",
     "timestamp_unit": "milliseconds",
     "movie_count": 1974,
-    "tv_count": 2057
+    "tv_count": 2060
   },
   "movies": {
     "5": {
@@ -679426,6 +679426,20 @@
         }
       }
     },
+    "71694": {
+      "imdb_id": "tt6439752",
+      "seasons": {
+        "1": {
+          "1": {
+            "intro": {
+              "start": 122000,
+              "end": 132000,
+              "score": 0
+            }
+          }
+        }
+      }
+    },
     "71712": {
       "imdb_id": "tt6470478",
       "seasons": {
@@ -788389,6 +788403,32 @@
               "duration": 2197400,
               "score": 0
             }
+          },
+          "6": {
+            "preview": {
+              "start": 0,
+              "end": 0,
+              "duration": 2330000,
+              "score": 0
+            },
+            "outro": {
+              "start": 2273200,
+              "end": 2330200,
+              "duration": 2330200,
+              "score": 0
+            },
+            "intro": {
+              "start": 384000,
+              "end": 434000,
+              "duration": 2330000,
+              "score": 0
+            },
+            "recap": {
+              "start": 0,
+              "end": 61000,
+              "duration": 2330000,
+              "score": 0
+            }
           }
         }
       }
@@ -816209,6 +816249,30 @@
               "start": 2172700,
               "end": 2329800,
               "duration": 2329800,
+              "score": 0
+            }
+          }
+        }
+      }
+    },
+    "138502": {
+      "imdb_id": "tt16026746",
+      "seasons": {
+        "2": {
+          "1": {
+            "intro": {
+              "start": 72000,
+              "end": 141000,
+              "score": 0
+            },
+            "recap": {
+              "start": 1000,
+              "end": 70000,
+              "score": 0
+            },
+            "outro": {
+              "start": 1721000,
+              "end": 1842000,
               "score": 0
             }
           }
@@ -854204,6 +854268,16 @@
               "end": 218100,
               "duration": 2303600,
               "score": 0
+            },
+            "recap": {
+              "start": 6000,
+              "end": 66000,
+              "score": 0
+            },
+            "outro": {
+              "start": 2255000,
+              "end": 2301000,
+              "score": 0
             }
           },
           "6": {
@@ -854212,6 +854286,16 @@
               "end": 308100,
               "duration": 2534100,
               "score": 0
+            },
+            "recap": {
+              "start": 6000,
+              "end": 66000,
+              "score": 0
+            },
+            "outro": {
+              "start": 2484000,
+              "end": 2532000,
+              "score": 0
             }
           },
           "7": {
@@ -854219,6 +854303,16 @@
               "start": 235600,
               "end": 298600,
               "duration": 3210800,
+              "score": 0
+            },
+            "recap": {
+              "start": 0,
+              "end": 67000,
+              "score": 0
+            },
+            "outro": {
+              "start": 3203100,
+              "end": 3283100,
               "score": 0
             }
           },
@@ -856885,6 +856979,20 @@
     "253391": {
       "imdb_id": "tt32268630",
       "seasons": {
+        "1": {
+          "1": {
+            "intro": {
+              "start": 759100,
+              "end": 769100,
+              "score": 0
+            },
+            "outro": {
+              "start": 2567000,
+              "end": 2598000,
+              "score": 0
+            }
+          }
+        },
         "2": {
           "1": {
             "outro": {
@@ -875345,6 +875453,21 @@
         }
       }
     },
+    "337600": {
+      "imdb_id": "tt48343927",
+      "seasons": {
+        "1": {
+          "1": {
+            "outro": {
+              "start": 2652000,
+              "end": 2737000,
+              "duration": 2737000,
+              "score": 0
+            }
+          }
+        }
+      }
+    },
     "338641": {
       "imdb_id": "tt36119015",
       "seasons": {
@@ -875695,6 +875818,26 @@
               "score": 0
             },
             "preview": {
+              "start": 0,
+              "end": 0,
+              "duration": 3065000,
+              "score": 0
+            }
+          },
+          "5": {
+            "intro": {
+              "start": 107000,
+              "end": 138000,
+              "duration": 3065000,
+              "score": 0
+            },
+            "preview": {
+              "start": 0,
+              "end": 0,
+              "duration": 3065000,
+              "score": 0
+            },
+            "recap": {
               "start": 0,
               "end": 0,
               "duration": 3065000,
